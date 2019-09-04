@@ -1,5 +1,5 @@
 ### Notes about readme installation instructions
-Old instructions in bbcmicrobit's site do not work on Ubuntu 18.04.  The instructions in this repo have been updated for a, simple, smooth experience.
+Old instructions in bbcmicrobit's site do not work on Ubuntu 18.04.  The instructions in this repo (readme.md) have been updated for a simple, smooth experience on Ubuntu 18.04.
 
 The updated instructions were created from a mix of
   * https://github.com/bbcmicrobit/micropython/issues/604
