@@ -1,6 +1,7 @@
 ### Build Frozen Bytecode (.mpy) Files from .py Modules
 
 * Build the cross compiler, mp-cross, v1.9.2
-  * See []
-From inside folder containing .py modules:
-  * ~<micropython/mpy-cross_path>/mpy-cross -v <module_name>.py
+  * See [[Cross Compiler Build]]
+* Navigate to inside the folder containing source .py modules
+* Convert .py to .mpy:
+  * ```~<micropython/mpy-cross_path>/mpy-cross <module_name>.py```
