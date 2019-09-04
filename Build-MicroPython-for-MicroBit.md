@@ -1,1 +1,0 @@
-See instructions near the top of the readme.md.
