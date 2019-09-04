@@ -9,4 +9,5 @@ The updated instructions were created from a mix of
   * https://linuxize.com/post/how-to-install-pip-on-ubuntu-18.04/
   * https://www.i-programmer.info/programming/hardware/9654-offline-cc-development-with-the-microbit-.html
   * https://github.com/bbcmicrobit/micropython/issues/113
+
 and from hours of experimentation and starting over.
