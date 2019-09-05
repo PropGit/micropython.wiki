@@ -11,3 +11,8 @@ The updated instructions were created from a mix of
   * https://github.com/bbcmicrobit/micropython/issues/113
 
 and from hours of experimentation and starting over.
+
+There are additional instructions for installing yotta below; however, they are now out of date with regards to Ubuntu 18.04.  They may still be useful for other platforms.
+
+http://docs.yottabuild.org/#installing
+
