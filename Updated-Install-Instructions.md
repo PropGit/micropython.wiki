@@ -1,5 +1,5 @@
-### Notes about readme installation instructions
-Old instructions in bbcmicrobit's site do not work on Ubuntu 18.04.  The instructions in this repo (readme.md) have been updated for a simple, smooth experience on Ubuntu 18.04.
+### Notes about [readme installation](https://github.com/PropGit/micropython/blob/master/README.md) instructions
+Old instructions in bbcmicrobit's site do not work on Ubuntu 18.04.  The instructions in this repo ([readme.md](https://github.com/PropGit/micropython/blob/master/README.md)) have been updated for a simple, smooth experience on Ubuntu 18.04.  (Additionally, [a PR was submitted](https://github.com/bbcmicrobit/micropython/pull/667) for MEF's bbcmicrobit repo to absorb the same updates).
 
 The updated instructions were created from a mix of
   * https://github.com/bbcmicrobit/micropython/issues/604
