@@ -9,7 +9,7 @@ cd micropython/
 git clone https://github.com/micropython/micropython.git .
 ```
 
-Change to v1.9.2 commit
+Change to v1.9.2 commit (where Damien's support for frozen modules was added)
 ```
 git checkout --force v1.9.2
 ```
